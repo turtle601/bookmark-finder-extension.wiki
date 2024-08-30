@@ -13,7 +13,7 @@
   </summary>
   <ul>
     <li><a href="https://github.com/turtle601/bookmark-ai-finder/wiki/%EA%B8%B0%ED%9A%8D">와이어 프레임</a></li>
-    <li><a href="">FSD 설계도</a></li>
+    <li><a href="https://www.figma.com/design/TcBnDm8nLfaJH96NIbTlYv/Bookmark-AI-Finder-WireFrame?node-id=0-1&t=uO8FFsMtYTvQP12V-1">FSD 설계도</a></li>
   </ul>
 </details>
 <details>
