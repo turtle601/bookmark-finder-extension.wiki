@@ -1,6 +1,6 @@
 <details>
   <summary>
-    <h3> 📌 기획 </h3>
+    📌 기획
   </summary>
   <ul>
     <li><a href="">소개</a></li>
