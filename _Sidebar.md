@@ -22,7 +22,7 @@
   </summary>
   <ul>
     <li><a href="https://www.figma.com/design/Owx49sO3r7lfv8RNbgJP3G/bookmark-ai-finder-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0-1&t=iU7yevp93Ep6izMC-1">디자인 시스템 설계도</a></li>
-    <li><a href="">디자인 시스템</a></li>
+    <li><a href="https://66d148d12fba8a9a6639a4c3-opuotgdokw.chromatic.com/?path=/docs/stories-shared-borderradius--docs">디자인 시스템</a></li>
   </ul>
 </details>
 
