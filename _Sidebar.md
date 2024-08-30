@@ -21,8 +21,8 @@
     🖼️ 디자인 시스템
   </summary>
   <ul>
-    <li><a href="">디자인 시스템 설계도</a></li>
-    <li><a href="https://github.com/turtle601/bookmark-ai-finder/wiki/%EA%B8%B0%ED%9A%8D">디자인 시스템</a></li>
+    <li><a href="https://www.figma.com/design/Owx49sO3r7lfv8RNbgJP3G/bookmark-ai-finder-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0-1&t=iU7yevp93Ep6izMC-1">디자인 시스템 설계도</a></li>
+    <li><a href="">디자인 시스템</a></li>
   </ul>
 </details>
 
