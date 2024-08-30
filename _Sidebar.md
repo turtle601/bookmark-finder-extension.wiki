@@ -4,7 +4,7 @@
   </summary>
   <ul>
     <li><a href="https://github.com/turtle601/bookmark-ai-finder/wiki/%EA%B8%B0%ED%9A%8D">소개</a></li>
-    <li><a href="">사용자 인터뷰</a></li>
+    <li><a href="https://github.com/turtle601/bookmark-ai-finder/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%ED%84%B0%EB%B7%B0">사용자 인터뷰</a></li>
   </ul>
 </details>
 <details>
